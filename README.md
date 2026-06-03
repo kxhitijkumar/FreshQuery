@@ -16,6 +16,17 @@ With the integration of **Real-time Streaming**, **Majority Consensus Logic**, a
 
 ---
 
+## New Features
+
+- **Structured JSON Output:** The LLM is prompted to return only valid JSON with `final_answer` and `explanation` keys, enabling deterministic parsing and downstream UI handling.
+- **SSE Streaming Endpoint (`/ask/stream`):** Server-Sent Events provide `token`, `done`, and `error` events so the frontend can render typewriter-style streaming and final sources in real time.
+- **System Metadata Endpoint (`/system`):** Lightweight health/config endpoint exposing service status, model/embedding configuration, and retrieval parameters.
+- **Robust JSON Parsing & Fallbacks:** The backend includes resilient JSON extraction and a readable fallback explanation when structured citations are unavailable.
+- **Rank-Tagged Crawling:** Live-crawled content is chunked and explicitly tagged with `Search Rank` and `Source` metadata so the LLM can prioritize prominence and transparently cite evidence.
+- **Whoogle JSON + HTML Fallbacks:** Search parsing supports both Whoogle's JSON responses and an HTML-scrape fallback to maximize reliability across deployments.
+
+---
+
 ## Technology Stack
 
 | Layer | Technology | Purpose |

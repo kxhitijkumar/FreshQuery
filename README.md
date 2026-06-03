@@ -34,7 +34,7 @@ With the integration of **Real-time Streaming**, **Majority Consensus Logic**, a
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/freshquery.git
+git clone https://github.com/kxhitijkumar/freshquery.git
 cd freshquery
 ```
 
